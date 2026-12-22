@@ -6,7 +6,8 @@
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=SONNELLINOENTHUSIAST&color=yellow&label=debts&style=flat-square)
+![](https://komarev.com/ghpvc/?username=SONNELLINOENTHUSIAST&color=yellowgreen&label=debts&style=plastic&abbreviated=true)
+
 
 
 ${\textsf{\color{#FFB46D} jax　　or　　don }}$
