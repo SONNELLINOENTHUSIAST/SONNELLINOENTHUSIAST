@@ -6,7 +6,7 @@
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=SONNELLINOENTHUSIAST&color=yellowgreen&label=debts&style=plastic&abbreviated=true)
+![](https://komarev.com/ghpvc/?username=SONNELLINOENTHUSIAST&color=yellowgreen&label=business&style=plastic&abbreviated=true)
 
 
 
